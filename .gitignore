@@ -1,0 +1,14 @@
+```text
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+
+# Environment Variables (Password DB jangan di-upload!)
+.env
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
